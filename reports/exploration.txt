@@ -1,0 +1,170 @@
+Exploration des fichiers CSV
+================================
+
+Fichier : dataset.csv
+Dimensions : 4920 lignes x 18 colonnes
+Colonnes : Disease, Symptom_1, Symptom_2, Symptom_3, Symptom_4, Symptom_5, Symptom_6, Symptom_7, Symptom_8, Symptom_9, Symptom_10, Symptom_11, Symptom_12, Symptom_13, Symptom_14, Symptom_15, Symptom_16, Symptom_17
+Valeurs manquantes : Symptom_4=348, Symptom_5=1206, Symptom_6=1986, Symptom_7=2652, Symptom_8=2976, Symptom_9=3228, Symptom_10=3408, Symptom_11=3726, Symptom_12=4176, Symptom_13=4416, Symptom_14=4614, Symptom_15=4680, Symptom_16=4728, Symptom_17=4848
+
+Fichier : Symptom-severity.csv
+Dimensions : 133 lignes x 2 colonnes
+Colonnes : Symptom, weight
+Valeurs manquantes : aucune
+
+Fichier : symptom_Description.csv
+Dimensions : 41 lignes x 2 colonnes
+Colonnes : Disease, Description
+Valeurs manquantes : aucune
+
+Fichier : symptom_precaution.csv
+Dimensions : 41 lignes x 5 colonnes
+Colonnes : Disease, Precaution_1, Precaution_2, Precaution_3, Precaution_4
+Valeurs manquantes : Precaution_3=1, Precaution_4=1
+
+Synthèse basée sur dataset.csv :
+Maladies uniques : 41
+Symptômes uniques : 131
+Lignes dupliquées (même maladie et mêmes symptômes, ordre ignoré) : 4616 sur 4920
+
+Noms à vérifier (aucune correction appliquée) :
+Espaces en trop au début ou à la fin :
+- maladie 'Diabetes ' dans dataset.csv, symptom_precaution.csv
+- maladie 'Hypertension ' dans dataset.csv, symptom_precaution.csv
+- symptôme ' abdominal_pain' dans dataset.csv
+- symptôme ' abnormal_menstruation' dans dataset.csv
+- symptôme ' acidity' dans dataset.csv
+- symptôme ' acute_liver_failure' dans dataset.csv
+- symptôme ' altered_sensorium' dans dataset.csv
+- symptôme ' anxiety' dans dataset.csv
+- symptôme ' back_pain' dans dataset.csv
+- symptôme ' belly_pain' dans dataset.csv
+- symptôme ' blackheads' dans dataset.csv
+- symptôme ' bladder_discomfort' dans dataset.csv
+- symptôme ' blister' dans dataset.csv
+- symptôme ' blood_in_sputum' dans dataset.csv
+- symptôme ' bloody_stool' dans dataset.csv
+- symptôme ' blurred_and_distorted_vision' dans dataset.csv
+- symptôme ' breathlessness' dans dataset.csv
+- symptôme ' brittle_nails' dans dataset.csv
+- symptôme ' bruising' dans dataset.csv
+- symptôme ' burning_micturition' dans dataset.csv
+- symptôme ' chest_pain' dans dataset.csv
+- symptôme ' chills' dans dataset.csv
+- symptôme ' cold_hands_and_feets' dans dataset.csv
+- symptôme ' coma' dans dataset.csv
+- symptôme ' congestion' dans dataset.csv
+- symptôme ' constipation' dans dataset.csv
+- symptôme ' continuous_feel_of_urine' dans dataset.csv
+- symptôme ' continuous_sneezing' dans dataset.csv
+- symptôme ' cough' dans dataset.csv
+- symptôme ' cramps' dans dataset.csv
+- symptôme ' dark_urine' dans dataset.csv
+- symptôme ' dehydration' dans dataset.csv
+- symptôme ' depression' dans dataset.csv
+- symptôme ' diarrhoea' dans dataset.csv
+- symptôme ' dischromic _patches' dans dataset.csv
+- symptôme ' distention_of_abdomen' dans dataset.csv
+- symptôme ' dizziness' dans dataset.csv
+- symptôme ' drying_and_tingling_lips' dans dataset.csv
+- symptôme ' enlarged_thyroid' dans dataset.csv
+- symptôme ' excessive_hunger' dans dataset.csv
+- symptôme ' extra_marital_contacts' dans dataset.csv
+- symptôme ' family_history' dans dataset.csv
+- symptôme ' fast_heart_rate' dans dataset.csv
+- symptôme ' fatigue' dans dataset.csv
+- symptôme ' fluid_overload' dans dataset.csv
+- symptôme ' foul_smell_of urine' dans dataset.csv
+- symptôme ' headache' dans dataset.csv
+- symptôme ' high_fever' dans dataset.csv
+- symptôme ' hip_joint_pain' dans dataset.csv
+- symptôme ' history_of_alcohol_consumption' dans dataset.csv
+- symptôme ' increased_appetite' dans dataset.csv
+- symptôme ' indigestion' dans dataset.csv
+- symptôme ' inflammatory_nails' dans dataset.csv
+- symptôme ' internal_itching' dans dataset.csv
+- symptôme ' irregular_sugar_level' dans dataset.csv
+- symptôme ' irritability' dans dataset.csv
+- symptôme ' irritation_in_anus' dans dataset.csv
+- symptôme ' joint_pain' dans dataset.csv
+- symptôme ' knee_pain' dans dataset.csv
+- symptôme ' lack_of_concentration' dans dataset.csv
+- symptôme ' lethargy' dans dataset.csv
+- symptôme ' loss_of_appetite' dans dataset.csv
+- symptôme ' loss_of_balance' dans dataset.csv
+- symptôme ' loss_of_smell' dans dataset.csv
+- symptôme ' malaise' dans dataset.csv
+- symptôme ' mild_fever' dans dataset.csv
+- symptôme ' mood_swings' dans dataset.csv
+- symptôme ' movement_stiffness' dans dataset.csv
+- symptôme ' mucoid_sputum' dans dataset.csv
+- symptôme ' muscle_pain' dans dataset.csv
+- symptôme ' muscle_wasting' dans dataset.csv
+- symptôme ' muscle_weakness' dans dataset.csv
+- symptôme ' nausea' dans dataset.csv
+- symptôme ' neck_pain' dans dataset.csv
+- symptôme ' nodal_skin_eruptions' dans dataset.csv
+- symptôme ' obesity' dans dataset.csv
+- symptôme ' pain_behind_the_eyes' dans dataset.csv
+- symptôme ' pain_during_bowel_movements' dans dataset.csv
+- symptôme ' pain_in_anal_region' dans dataset.csv
+- symptôme ' painful_walking' dans dataset.csv
+- symptôme ' palpitations' dans dataset.csv
+- symptôme ' passage_of_gases' dans dataset.csv
+- symptôme ' patches_in_throat' dans dataset.csv
+- symptôme ' phlegm' dans dataset.csv
+- symptôme ' polyuria' dans dataset.csv
+- symptôme ' prominent_veins_on_calf' dans dataset.csv
+- symptôme ' puffy_face_and_eyes' dans dataset.csv
+- symptôme ' pus_filled_pimples' dans dataset.csv
+- symptôme ' receiving_blood_transfusion' dans dataset.csv
+- symptôme ' receiving_unsterile_injections' dans dataset.csv
+- symptôme ' red_sore_around_nose' dans dataset.csv
+- symptôme ' red_spots_over_body' dans dataset.csv
+- symptôme ' redness_of_eyes' dans dataset.csv
+- symptôme ' restlessness' dans dataset.csv
+- symptôme ' runny_nose' dans dataset.csv
+- symptôme ' rusty_sputum' dans dataset.csv
+- symptôme ' scurring' dans dataset.csv
+- symptôme ' shivering' dans dataset.csv
+- symptôme ' silver_like_dusting' dans dataset.csv
+- symptôme ' sinus_pressure' dans dataset.csv
+- symptôme ' skin_peeling' dans dataset.csv
+- symptôme ' skin_rash' dans dataset.csv
+- symptôme ' slurred_speech' dans dataset.csv
+- symptôme ' small_dents_in_nails' dans dataset.csv
+- symptôme ' spinning_movements' dans dataset.csv
+- symptôme ' spotting_ urination' dans dataset.csv
+- symptôme ' stiff_neck' dans dataset.csv
+- symptôme ' stomach_bleeding' dans dataset.csv
+- symptôme ' stomach_pain' dans dataset.csv
+- symptôme ' sunken_eyes' dans dataset.csv
+- symptôme ' sweating' dans dataset.csv
+- symptôme ' swelled_lymph_nodes' dans dataset.csv
+- symptôme ' swelling_joints' dans dataset.csv
+- symptôme ' swelling_of_stomach' dans dataset.csv
+- symptôme ' swollen_blood_vessels' dans dataset.csv
+- symptôme ' swollen_extremeties' dans dataset.csv
+- symptôme ' swollen_legs' dans dataset.csv
+- symptôme ' throat_irritation' dans dataset.csv
+- symptôme ' toxic_look_(typhos)' dans dataset.csv
+- symptôme ' ulcers_on_tongue' dans dataset.csv
+- symptôme ' unsteadiness' dans dataset.csv
+- symptôme ' visual_disturbances' dans dataset.csv
+- symptôme ' vomiting' dans dataset.csv
+- symptôme ' watering_from_eyes' dans dataset.csv
+- symptôme ' weakness_in_limbs' dans dataset.csv
+- symptôme ' weakness_of_one_body_side' dans dataset.csv
+- symptôme ' weight_gain' dans dataset.csv
+- symptôme ' weight_loss' dans dataset.csv
+- symptôme ' yellow_crust_ooze' dans dataset.csv
+- symptôme ' yellow_urine' dans dataset.csv
+- symptôme ' yellowing_of_eyes' dans dataset.csv
+- symptôme ' yellowish_skin' dans dataset.csv
+Variantes de casse, d'espacement ou d'underscore entre fichiers :
+- symptôme : 'dischromic _patches' (dataset.csv); 'dischromic_patches' (Symptom-severity.csv)
+- symptôme : 'foul_smell_of urine' (dataset.csv); 'foul_smell_ofurine' (Symptom-severity.csv)
+- symptôme : 'spotting_ urination' (dataset.csv); 'spotting_urination' (Symptom-severity.csv)
+Paires de noms proches à vérifier pour une faute de frappe :
+- maladie : 'Dimorphic hemmorhoids(piles)' (dataset.csv, symptom_precaution.csv) / 'Dimorphic hemorrhoids(piles)' (symptom_Description.csv)
+
+Les fichiers CSV d'origine n'ont pas été modifiés.

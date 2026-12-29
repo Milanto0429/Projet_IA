@@ -1,0 +1,173 @@
+type,nom_anglais,nom_francais,a_verifier
+symptome,abdominal_pain,douleur abdominale,non
+symptome,abnormal_menstruation,règles irrégulières,non
+symptome,acidity,acidité gastrique,oui
+symptome,acute_liver_failure,insuffisance aiguë du foie,non
+symptome,altered_sensorium,confusion ou conscience altérée,oui
+symptome,anxiety,anxiété,non
+symptome,back_pain,mal de dos,non
+symptome,belly_pain,mal au ventre,non
+symptome,blackheads,points noirs,non
+symptome,bladder_discomfort,gêne à la vessie,oui
+symptome,blister,ampoule,non
+symptome,blood_in_sputum,sang dans les crachats,non
+symptome,bloody_stool,selles sanglantes,non
+symptome,blurred_and_distorted_vision,vision floue et déformée,non
+symptome,breathlessness,essoufflement,non
+symptome,brittle_nails,ongles cassants,non
+symptome,bruising,bleus,non
+symptome,burning_micturition,brûlure en urinant,non
+symptome,chest_pain,douleur à la poitrine,non
+symptome,chills,frissons,non
+symptome,cold_hands_and_feets,mains et pieds froids,non
+symptome,coma,coma,non
+symptome,congestion,nez ou voies respiratoires encombrés,oui
+symptome,constipation,constipation,non
+symptome,continuous_feel_of_urine,envie constante d'uriner,oui
+symptome,continuous_sneezing,éternuements répétés,non
+symptome,cough,toux,non
+symptome,cramps,crampes,non
+symptome,dark_urine,urine foncée,non
+symptome,dehydration,déshydratation,non
+symptome,depression,dépression,non
+symptome,diarrhoea,diarrhée,non
+symptome,dischromic_patches,taches de couleur inhabituelle sur la peau,oui
+symptome,distention_of_abdomen,ventre gonflé,non
+symptome,dizziness,étourdissements,non
+symptome,drying_and_tingling_lips,lèvres sèches avec picotements,non
+symptome,enlarged_thyroid,thyroïde gonflée,non
+symptome,excessive_hunger,faim excessive,non
+symptome,extra_marital_contacts,relations sexuelles hors couple,oui
+symptome,family_history,antécédents familiaux,non
+symptome,fast_heart_rate,rythme cardiaque rapide,non
+symptome,fatigue,fatigue,non
+symptome,fluid_overload,excès de liquide dans le corps,oui
+symptome,foul_smell_ofurine,urine qui sent mauvais,non
+symptome,headache,mal de tête,non
+symptome,high_fever,forte fièvre,non
+symptome,hip_joint_pain,douleur à la hanche,non
+symptome,history_of_alcohol_consumption,antécédents de consommation d'alcool,non
+symptome,increased_appetite,appétit augmenté,non
+symptome,indigestion,indigestion,non
+symptome,inflammatory_nails,ongles enflammés,oui
+symptome,internal_itching,démangeaisons internes,oui
+symptome,irregular_sugar_level,taux de sucre irrégulier,oui
+symptome,irritability,irritabilité,non
+symptome,irritation_in_anus,irritation de l'anus,non
+symptome,itching,démangeaisons,non
+symptome,joint_pain,douleurs articulaires,non
+symptome,knee_pain,douleur au genou,non
+symptome,lack_of_concentration,manque de concentration,non
+symptome,lethargy,grande fatigue,non
+symptome,loss_of_appetite,perte d'appétit,non
+symptome,loss_of_balance,perte d'équilibre,non
+symptome,loss_of_smell,perte de l'odorat,non
+symptome,malaise,malaise,non
+symptome,mild_fever,fièvre légère,non
+symptome,mood_swings,sautes d'humeur,non
+symptome,movement_stiffness,raideur des mouvements,non
+symptome,mucoid_sputum,crachats glaireux,oui
+symptome,muscle_pain,douleurs musculaires,non
+symptome,muscle_wasting,fonte musculaire,non
+symptome,muscle_weakness,faiblesse musculaire,non
+symptome,nausea,nausées,non
+symptome,neck_pain,douleur au cou,non
+symptome,nodal_skin_eruptions,éruptions cutanées en nodules,oui
+symptome,obesity,obésité,non
+symptome,pain_behind_the_eyes,douleur derrière les yeux,non
+symptome,pain_during_bowel_movements,douleur en allant à la selle,non
+symptome,pain_in_anal_region,douleur anale,non
+symptome,painful_walking,douleur en marchant,non
+symptome,palpitations,palpitations,non
+symptome,passage_of_gases,émission de gaz intestinaux,non
+symptome,patches_in_throat,plaques dans la gorge,oui
+symptome,phlegm,glaires,non
+symptome,polyuria,urines fréquentes et abondantes,non
+symptome,prominent_veins_on_calf,veines saillantes au mollet,non
+symptome,puffy_face_and_eyes,visage et yeux gonflés,non
+symptome,pus_filled_pimples,boutons remplis de pus,non
+symptome,receiving_blood_transfusion,transfusion sanguine reçue,oui
+symptome,receiving_unsterile_injections,injections non stériles reçues,oui
+symptome,red_sore_around_nose,plaie rouge autour du nez,non
+symptome,red_spots_over_body,taches rouges sur le corps,non
+symptome,redness_of_eyes,yeux rouges,non
+symptome,restlessness,agitation,non
+symptome,runny_nose,nez qui coule,non
+symptome,rusty_sputum,crachats couleur rouille,oui
+symptome,scurring,cicatrices ou marques sur la peau,oui
+symptome,shivering,tremblements,non
+symptome,silver_like_dusting,squames argentées sur la peau,oui
+symptome,sinus_pressure,pression dans les sinus,non
+symptome,skin_peeling,peau qui pèle,non
+symptome,skin_rash,éruption cutanée,non
+symptome,slurred_speech,parole pâteuse,non
+symptome,small_dents_in_nails,petits creux sur les ongles,non
+symptome,spinning_movements,sensation que tout tourne,oui
+symptome,spotting_urination,traces de sang en urinant,oui
+symptome,stiff_neck,raideur de la nuque,non
+symptome,stomach_bleeding,saignement de l'estomac,oui
+symptome,stomach_pain,douleur à l'estomac,non
+symptome,sunken_eyes,yeux creusés,non
+symptome,sweating,transpiration,non
+symptome,swelled_lymph_nodes,ganglions gonflés,non
+symptome,swelling_joints,articulations gonflées,non
+symptome,swelling_of_stomach,gonflement du ventre,non
+symptome,swollen_blood_vessels,vaisseaux sanguins gonflés,oui
+symptome,swollen_extremeties,mains ou pieds gonflés,oui
+symptome,swollen_legs,jambes gonflées,non
+symptome,throat_irritation,irritation de la gorge,non
+symptome,toxic_look_(typhos),air très malade lié à la typhoïde,oui
+symptome,ulcers_on_tongue,ulcères sur la langue,non
+symptome,unsteadiness,démarche instable,non
+symptome,visual_disturbances,troubles de la vision,non
+symptome,vomiting,vomissements,non
+symptome,watering_from_eyes,yeux larmoyants,non
+symptome,weakness_in_limbs,faiblesse des membres,non
+symptome,weakness_of_one_body_side,faiblesse d'un côté du corps,non
+symptome,weight_gain,prise de poids,non
+symptome,weight_loss,perte de poids,non
+symptome,yellow_crust_ooze,croûtes jaunes qui suintent,oui
+symptome,yellow_urine,urine jaune,non
+symptome,yellowing_of_eyes,jaunissement des yeux,non
+symptome,yellowish_skin,peau jaunâtre,non
+maladie,(vertigo) paroymsal positional vertigo,vertige positionnel par crises,oui
+maladie,acne,acné,non
+maladie,aids,SIDA,non
+maladie,alcoholic hepatitis,hépatite alcoolique,non
+maladie,allergy,allergie,non
+maladie,arthritis,arthrite,non
+maladie,bronchial asthma,asthme bronchique,non
+maladie,cervical spondylosis,arthrose des vertèbres du cou,non
+maladie,chicken pox,varicelle,non
+maladie,chronic cholestasis,cholestase chronique,oui
+maladie,common cold,rhume,non
+maladie,dengue,dengue,non
+maladie,diabetes,diabète,non
+maladie,dimorphic hemmorhoids(piles),hémorroïdes,oui
+maladie,drug reaction,réaction à un médicament,non
+maladie,fungal infection,mycose,non
+maladie,gastroenteritis,gastro-entérite,non
+maladie,gerd,reflux gastro-œsophagien,non
+maladie,heart attack,crise cardiaque,non
+maladie,hepatitis a,hépatite A,non
+maladie,hepatitis b,hépatite B,non
+maladie,hepatitis c,hépatite C,non
+maladie,hepatitis d,hépatite D,non
+maladie,hepatitis e,hépatite E,non
+maladie,hypertension,hypertension,non
+maladie,hyperthyroidism,hyperthyroïdie,non
+maladie,hypoglycemia,hypoglycémie,non
+maladie,hypothyroidism,hypothyroïdie,non
+maladie,impetigo,impétigo,non
+maladie,jaundice,jaunisse,non
+maladie,malaria,paludisme,non
+maladie,migraine,migraine,non
+maladie,osteoarthristis,arthrose,oui
+maladie,paralysis (brain hemorrhage),paralysie après une hémorragie cérébrale,non
+maladie,peptic ulcer diseae,ulcère gastroduodénal,oui
+maladie,pneumonia,pneumonie,non
+maladie,psoriasis,psoriasis,non
+maladie,tuberculosis,tuberculose,non
+maladie,typhoid,typhoïde,non
+maladie,urinary tract infection,infection urinaire,non
+maladie,varicose veins,varices,non
