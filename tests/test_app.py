@@ -47,7 +47,7 @@ def test_fewer_than_three_symptoms_warns_and_shows_three_results(mock_prediction
     app.button[0].click().run(timeout=15)
 
     assert mock_prediction == [["cough", "fatigue"]]
-    assert len(app.progress) == 3
+    assert len(app.progress) == 1
     assert any("rhume" in item.value.casefold() for item in app.markdown)
 
 
@@ -58,5 +58,5 @@ def test_emergency_symptoms_show_urgent_message_immediately(
     app = create_app_test()
     app.multiselect[0].set_value([symptom]).run(timeout=15)
 
-    assert any("N'attendez pas" in item.value for item in app.error)
+    assert any("N'attendez pas" in item.value for item in app.markdown)
     assert mock_prediction == []

@@ -29,3 +29,15 @@ L'exploration ecrit `reports/exploration.txt`. La preparation genere `data/clean
 - `models/` : artefacts entraines, generes localement.
 - `reports/` : exploration et rapport technique.
 - `tests/` : tests pytest et tests d'interface Streamlit.
+
+## Déploiement gratuit
+
+Les deux modèles `.joblib` sont suivis par Git pour que l'application puisse les charger dans le cloud. Les versions de Python et des bibliothèques sont fixées pour garder ces artefacts compatibles.
+
+1. Ouvrez [Streamlit Community Cloud](https://share.streamlit.io) et connectez-le au compte GitHub qui a accès au dépôt.
+2. Cliquez sur **Create app**, puis **Yup, I have an app**.
+3. Sélectionnez `Milanto0429/Projet_IA`, la branche `main` et le fichier principal `app.py`.
+4. Dans **Advanced settings**, choisissez Python `3.14`.
+5. Cliquez sur **Deploy**. Une fois le lancement terminé, partagez l'URL `*.streamlit.app` fournie par le service.
+
+Le dépôt est public et l'application sera accessible à toute personne ayant son URL. Aucun secret n'est requis. Les futurs commits poussés sur `main` sont redéployés automatiquement.

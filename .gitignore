@@ -3,5 +3,7 @@
 __pycache__/
 *.py[cod]
 *.joblib
+!models/model.joblib
+!models/model_partial.joblib
 *.pkl
 .streamlit/secrets.toml
